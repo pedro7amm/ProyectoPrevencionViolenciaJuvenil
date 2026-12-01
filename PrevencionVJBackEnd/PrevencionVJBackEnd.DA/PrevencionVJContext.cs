@@ -10,6 +10,7 @@ namespace PrevencionVJBackEnd.DA
         {
         }
 
+        public DbSet<CuentaAcceso> CuentasAcceso { get; set; }
         public DbSet<Provincia> Provincias { get; set; }
         public DbSet<Canton> Cantones { get; set; }
         public DbSet<Distrito> Distritos { get; set; }
@@ -21,12 +22,14 @@ namespace PrevencionVJBackEnd.DA
         public DbSet<Actividad> Actividades { get; set; }
         public DbSet<Participacion> Participaciones { get; set; }
         public DbSet<Alerta> Alertas { get; set; }
+        public DbSet<AlertaActividadAutomatica> AlertasActividadesAutomaticas { get; set; }
         public DbSet<Seguimiento> Seguimientos { get; set; }
         public DbSet<CentroEducativo> CentrosEducativos { get; set; }
         public DbSet<UsuarioCentroEducativo> UsuariosCentrosEducativos { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
+            modelBuilder.Entity<CuentaAcceso>().HasIndex(c => c.Correo).IsUnique();
             modelBuilder.Entity<Canton>()
                 .HasOne(c => c.Provincia)
                 .WithMany(p => p.Cantones)

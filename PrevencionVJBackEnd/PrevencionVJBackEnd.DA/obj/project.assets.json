@@ -3768,11 +3768,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Escriotrio BU\\UIA\\CUATRI X\\arq software\\proyecto\\code\\ProyectoPrevencionViolenciaJuvenil\\PrevencionVJBackEnd\\PrevencionVJBackEnd.DA\\PrevencionVJBackEnd.DA.csproj",
+      "projectUniqueName": "C:\\Users\\CS\\Downloads\\ProyectoPrevencionJuvenil\\WorldSolutions_Final\\PrevencionVJBackEnd\\PrevencionVJBackEnd.DA\\PrevencionVJBackEnd.DA.csproj",
       "projectName": "PrevencionVJBackEnd.DA",
-      "projectPath": "D:\\Escriotrio BU\\UIA\\CUATRI X\\arq software\\proyecto\\code\\ProyectoPrevencionViolenciaJuvenil\\PrevencionVJBackEnd\\PrevencionVJBackEnd.DA\\PrevencionVJBackEnd.DA.csproj",
+      "projectPath": "C:\\Users\\CS\\Downloads\\ProyectoPrevencionJuvenil\\WorldSolutions_Final\\PrevencionVJBackEnd\\PrevencionVJBackEnd.DA\\PrevencionVJBackEnd.DA.csproj",
       "packagesPath": "C:\\Users\\CS\\.nuget\\packages\\",
-      "outputPath": "D:\\Escriotrio BU\\UIA\\CUATRI X\\arq software\\proyecto\\code\\ProyectoPrevencionViolenciaJuvenil\\PrevencionVJBackEnd\\PrevencionVJBackEnd.DA\\obj\\",
+      "outputPath": "C:\\Users\\CS\\Downloads\\ProyectoPrevencionJuvenil\\WorldSolutions_Final\\PrevencionVJBackEnd\\PrevencionVJBackEnd.DA\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -3794,11 +3794,11 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "D:\\Escriotrio BU\\UIA\\CUATRI X\\arq software\\proyecto\\code\\ProyectoPrevencionViolenciaJuvenil\\PrevencionVJBackEnd\\PrevencionVJBackEnd.BL\\PrevencionVJBackEnd.BL.csproj": {
-              "projectPath": "D:\\Escriotrio BU\\UIA\\CUATRI X\\arq software\\proyecto\\code\\ProyectoPrevencionViolenciaJuvenil\\PrevencionVJBackEnd\\PrevencionVJBackEnd.BL\\PrevencionVJBackEnd.BL.csproj"
+            "C:\\Users\\CS\\Downloads\\ProyectoPrevencionJuvenil\\WorldSolutions_Final\\PrevencionVJBackEnd\\PrevencionVJBackEnd.BL\\PrevencionVJBackEnd.BL.csproj": {
+              "projectPath": "C:\\Users\\CS\\Downloads\\ProyectoPrevencionJuvenil\\WorldSolutions_Final\\PrevencionVJBackEnd\\PrevencionVJBackEnd.BL\\PrevencionVJBackEnd.BL.csproj"
             },
-            "D:\\Escriotrio BU\\UIA\\CUATRI X\\arq software\\proyecto\\code\\ProyectoPrevencionViolenciaJuvenil\\PrevencionVJBackEnd\\PrevencionVJBackEnd.Model\\PrevencionVJBackEnd.Model.csproj": {
-              "projectPath": "D:\\Escriotrio BU\\UIA\\CUATRI X\\arq software\\proyecto\\code\\ProyectoPrevencionViolenciaJuvenil\\PrevencionVJBackEnd\\PrevencionVJBackEnd.Model\\PrevencionVJBackEnd.Model.csproj"
+            "C:\\Users\\CS\\Downloads\\ProyectoPrevencionJuvenil\\WorldSolutions_Final\\PrevencionVJBackEnd\\PrevencionVJBackEnd.Model\\PrevencionVJBackEnd.Model.csproj": {
+              "projectPath": "C:\\Users\\CS\\Downloads\\ProyectoPrevencionJuvenil\\WorldSolutions_Final\\PrevencionVJBackEnd\\PrevencionVJBackEnd.Model\\PrevencionVJBackEnd.Model.csproj"
             }
           }
         }

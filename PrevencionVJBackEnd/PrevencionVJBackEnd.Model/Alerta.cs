@@ -1,4 +1,4 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
 namespace PrevencionVJBackEnd.Model
@@ -27,6 +27,9 @@ namespace PrevencionVJBackEnd.Model
         public int IdEstudiante { get; set; }
 
         public Usuario? Estudiante { get; set; }
+
+        [Column("IdCuentaAutoridad")]
+        public int? IdCuentaAutoridad { get; set; }
 
         [Column("encargadoCreacionAlerta_idUsuario1")]
         public int IdEncargadoCreacion { get; set; }

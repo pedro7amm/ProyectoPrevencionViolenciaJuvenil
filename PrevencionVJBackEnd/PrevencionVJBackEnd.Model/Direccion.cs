@@ -1,5 +1,6 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
+using System.Text.Json.Serialization;
 
 namespace PrevencionVJBackEnd.Model
 {
@@ -28,10 +29,13 @@ namespace PrevencionVJBackEnd.Model
 
         public Distrito? Distrito { get; set; }
 
+        [JsonIgnore]
         public ICollection<Comunidad>? Comunidades { get; set; }
 
+        [JsonIgnore]
         public ICollection<Actividad>? Actividades { get; set; }
 
+        [JsonIgnore]
         public ICollection<CentroEducativo>? CentrosEducativos { get; set; }
     }
 }

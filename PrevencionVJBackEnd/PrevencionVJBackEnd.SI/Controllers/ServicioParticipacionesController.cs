@@ -1,9 +1,11 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using PrevencionVJBackEnd.BL;
 using PrevencionVJBackEnd.Model;
 
 namespace PrevencionVJBackEnd.SI.Controllers
 {
+    [Authorize(Roles = "Administrador")]
     [ApiController]
     [Route("api/[controller]")]
     public class ServicioParticipacionesController : ControllerBase

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PrevencionVJBackEnd.Model")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bc9c02fd3f06dca82af0ae685b1cb6a6ac3c88ea")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("PrevencionVJBackEnd.Model")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PrevencionVJBackEnd.Model")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

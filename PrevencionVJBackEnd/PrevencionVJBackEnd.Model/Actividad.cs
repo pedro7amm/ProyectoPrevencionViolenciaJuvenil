@@ -1,4 +1,4 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
 namespace PrevencionVJBackEnd.Model
@@ -33,6 +33,9 @@ namespace PrevencionVJBackEnd.Model
         public int IdComunidad { get; set; }
 
         public Comunidad? Comunidad { get; set; }
+
+        [Column("IdCentroOrganizador")]
+        public int? IdCentroOrganizador { get; set; }
 
         [Column("catalogoEstadoActividad_idcatalogo")]
         public int IdEstadoActividad { get; set; }

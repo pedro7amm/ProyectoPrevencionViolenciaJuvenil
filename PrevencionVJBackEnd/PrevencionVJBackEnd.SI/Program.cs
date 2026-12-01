@@ -1,8 +1,13 @@
+using PrevencionVJBackEnd.SI.Servicios;
+using PrevencionVJBackEnd.SI.Seguridad;
 using Microsoft.EntityFrameworkCore;
 using PrevencionVJBackEnd.BL;
 using PrevencionVJBackEnd.DA;
 
-var builder = WebApplication.CreateBuilder(args);
+var crearAdmin = args.Contains("--crear-admin");
+var builder = WebApplication.CreateBuilder(args.Where(a => a != "--crear-admin").ToArray());
+builder.Services.AgregarSeguridad();
+builder.Services.AddHostedService<RevisionAutomaticaActividades>();
 
 // ==========================
 // Servicios del contenedor
@@ -76,10 +81,11 @@ builder.Services.AddScoped<IAdministradorUsuariosCentrosEducativos,
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowAll", policy =>
-        policy.AllowAnyOrigin().AllowAnyMethod().AllowAnyHeader());
+        policy.WithOrigins("http://127.0.0.1:5500", "http://localhost:5500").AllowAnyMethod().AllowAnyHeader());
 });
 
 var app = builder.Build();
+if (crearAdmin) { await ConfiguracionSeguridad.CrearAdmin(app.Services); return; }
 
 // ==========================
 // Middleware
@@ -90,8 +96,11 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
-app.UseCors("AllowAll");
 app.UseHttpsRedirection();
+app.UseRouting();
+app.UseCors("AllowAll");
+app.UseRateLimiter();
+app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();

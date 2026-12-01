@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "D:\\Escriotrio BU\\UIA\\CUATRI X\\arq software\\proyecto\\code\\ProyectoPrevencionViolenciaJuvenil\\PrevencionVJBackEnd\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{093E6222-A1A4-5AB3-D531-388D835FE1C3}|PrevencionVJBackEnd.SI\\PrevencionVJBackEnd.SI.csproj|d:\\escriotrio bu\\uia\\cuatri x\\arq software\\proyecto\\code\\proyectoprevencionviolenciajuvenil\\prevencionvjbackend\\prevencionvjbackend.si\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{093E6222-A1A4-5AB3-D531-388D835FE1C3}|PrevencionVJBackEnd.SI\\PrevencionVJBackEnd.SI.csproj|solutionrelative:prevencionvjbackend.si\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{093E6222-A1A4-5AB3-D531-388D835FE1C3}|PrevencionVJBackEnd.SI\\PrevencionVJBackEnd.SI.csproj|d:\\escriotrio bu\\uia\\cuatri x\\arq software\\proyecto\\code\\proyectoprevencionviolenciajuvenil\\prevencionvjbackend\\prevencionvjbackend.si\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{093E6222-A1A4-5AB3-D531-388D835FE1C3}|PrevencionVJBackEnd.SI\\PrevencionVJBackEnd.SI.csproj|solutionrelative:prevencionvjbackend.si\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B8120B6-1D07-9990-C522-242D0A587766}|PrevencionVJBackEnd.DA\\PrevencionVJBackEnd.DA.csproj|d:\\escriotrio bu\\uia\\cuatri x\\arq software\\proyecto\\code\\proyectoprevencionviolenciajuvenil\\prevencionvjbackend\\prevencionvjbackend.da\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B8120B6-1D07-9990-C522-242D0A587766}|PrevencionVJBackEnd.DA\\PrevencionVJBackEnd.DA.csproj|solutionrelative:prevencionvjbackend.da\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{093E6222-A1A4-5AB3-D531-388D835FE1C3}|PrevencionVJBackEnd.SI\\PrevencionVJBackEnd.SI.csproj|d:\\escriotrio bu\\uia\\cuatri x\\arq software\\proyecto\\code\\proyectoprevencionviolenciajuvenil\\prevencionvjbackend\\prevencionvjbackend.si\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{093E6222-A1A4-5AB3-D531-388D835FE1C3}|PrevencionVJBackEnd.SI\\PrevencionVJBackEnd.SI.csproj|solutionrelative:prevencionvjbackend.si\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{093E6222-A1A4-5AB3-D531-388D835FE1C3}|PrevencionVJBackEnd.SI\\PrevencionVJBackEnd.SI.csproj|d:\\escriotrio bu\\uia\\cuatri x\\arq software\\proyecto\\code\\proyectoprevencionviolenciajuvenil\\prevencionvjbackend\\prevencionvjbackend.si\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -22,11 +26,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "D:\\Escriotrio BU\\UIA\\CUATRI X\\arq software\\proyecto\\code\\ProyectoPrevencionViolenciaJuvenil\\PrevencionVJBackEnd\\PrevencionVJBackEnd.DA\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "PrevencionVJBackEnd.DA\\UsuarioRepository.cs",
+              "ToolTip": "D:\\Escriotrio BU\\UIA\\CUATRI X\\arq software\\proyecto\\code\\ProyectoPrevencionViolenciaJuvenil\\PrevencionVJBackEnd\\PrevencionVJBackEnd.DA\\UsuarioRepository.cs",
+              "RelativeToolTip": "PrevencionVJBackEnd.DA\\UsuarioRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T23:25:55.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\Escriotrio BU\\UIA\\CUATRI X\\arq software\\proyecto\\code\\ProyectoPrevencionViolenciaJuvenil\\PrevencionVJBackEnd\\PrevencionVJBackEnd.SI\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "PrevencionVJBackEnd.SI\\Properties\\launchSettings.json",
@@ -39,7 +56,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Escriotrio BU\\UIA\\CUATRI X\\arq software\\proyecto\\code\\ProyectoPrevencionViolenciaJuvenil\\PrevencionVJBackEnd\\PrevencionVJBackEnd.SI\\Program.cs",
               "RelativeDocumentMoniker": "PrevencionVJBackEnd.SI\\Program.cs",
@@ -52,13 +69,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Escriotrio BU\\UIA\\CUATRI X\\arq software\\proyecto\\code\\ProyectoPrevencionViolenciaJuvenil\\PrevencionVJBackEnd\\PrevencionVJBackEnd.SI\\appsettings.json",
               "RelativeDocumentMoniker": "PrevencionVJBackEnd.SI\\appsettings.json",
               "ToolTip": "D:\\Escriotrio BU\\UIA\\CUATRI X\\arq software\\proyecto\\code\\ProyectoPrevencionViolenciaJuvenil\\PrevencionVJBackEnd\\PrevencionVJBackEnd.SI\\appsettings.json",
               "RelativeToolTip": "PrevencionVJBackEnd.SI\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-11-24T23:00:16.602Z",
               "EditorCaption": ""

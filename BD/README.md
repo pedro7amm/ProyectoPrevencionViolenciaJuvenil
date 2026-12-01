@@ -1,0 +1,1 @@
+El script `PrevencionJuvenil_Final.sql` es la referencia del esquema final. El archivo `.mwb` es el diagrama original aportado por el equipo, anterior a las ampliaciones de cuentas y alertas. No se requiere MySQL Workbench para ejecutar el proyecto.
